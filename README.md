@@ -7,7 +7,6 @@ Based in Kolkata, India.
 ## About
 - Building a React Native (Expo) mobile app.
 - Studying transformers by implementing GPT-style models in PyTorch. See [RishuAI](https://github.com/r1shurajak/RishuAI).
-- Open to: [add your target role or "open to work"]
 
 ## Tech
 React Native · Expo · JavaScript · Python · PyTorch · HTML/CSS
