@@ -20,4 +20,5 @@ Based in Kolkata, India.
 - **ML:** Python, PyTorch
 
 ## Links
-- Website: https://rishumadeagameforyou.dpdns.org/
+- Little Elsewhere: https://rishumadeagameforyou.dpdns.org/
+- Bloomisle: https://gamesbyrishu.de5.net/
