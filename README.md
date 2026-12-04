@@ -1,16 +1,16 @@
-## Hi there 👋
+# Rishu Rajak
 
-<!--
-**r1shurajak/r1shurajak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**React Native / Expo developer building mobile apps, and learning how LLMs work by building them from scratch.**
 
-Here are some ideas to get you started:
+Based in Kolkata, India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+- Building a React Native (Expo) mobile app.
+- Studying transformers by implementing GPT-style models in PyTorch. See [RishuAI](https://github.com/r1shurajak/RishuAI).
+- Open to: [add your target role or "open to work"]
+
+## Tech
+React Native · Expo · JavaScript · Python · PyTorch · HTML/CSS
+
+## Links
+- Website: https://rishumadeagameforyou.dpdns.org/
