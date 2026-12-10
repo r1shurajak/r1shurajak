@@ -21,4 +21,4 @@ Based in Kolkata, India.
 
 ## Links
 - Little Elsewhere: https://rishumadeagameforyou.dpdns.org/
-- Bloomisle: https://gamesbyrishu.de5.net/
+- Bloomisle: https://bloomislegame.com/
